@@ -2,6 +2,8 @@
 
 Dashboard interactivo desarrollado con **Python**, **Streamlit**, **Pandas** y **Plotly** para analizar los resultados de la encuesta *Radiografía de los profesionales de datos en Latinoamérica* (Sesión 3 · Instituto de Analítica y Negocios).
 
+👉 Ver el dashboard en vivo: https://dashboard3-3ahainfdibhcpl8b8msw3h.streamlit.app/
+
 La aplicación permite explorar el perfil de los participantes y responder una pregunta clave para la planificación académica: **¿Conviene elegir para el próximo taller la herramienta más utilizada o aquella que más personas desean aprender?**
 
 ---
